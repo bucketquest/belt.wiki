@@ -1,0 +1,1 @@
+Habitat Mars or Habbers is a hotel franchise that started in Mars and expanded to the Minor Planets and Moons when Mars went to shit.
