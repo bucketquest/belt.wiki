@@ -7,8 +7,8 @@ Size: 4 acres
 Population: 230
 
 Ages:
-* 20% under 14 [eyo]()
-* 10% over 60 eyo
+* 20% under 14 [ecyr](./Calendars)
+* 10% over 60 ecyr
 
 Labor Pool:
 * 7 Craftsmen
