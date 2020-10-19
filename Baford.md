@@ -3,7 +3,7 @@ Location: Ceres (just below surface), Water co territory
 
 Size: 4 acres
 
-![Baford](https://postimg.cc/Q9DLyqVj)
+![Baford](https://i.postimg.cc/xCJ0qx2N/baford.jpg)
 
 ### Demographics
 Population: 230
