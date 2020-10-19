@@ -1,0 +1,1 @@
+Granted Water Mining rights to a section of Ceres at a set rate that expires at a set time by the [CTO]().
