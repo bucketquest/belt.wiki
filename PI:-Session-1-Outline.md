@@ -20,4 +20,4 @@ Act 2
 ***
 
 Act 3
-3. Reveal by PC's cleverness or by an ambush
+1. Reveal by PC's cleverness or by an ambush
