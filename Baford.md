@@ -14,7 +14,7 @@ Labor Pool:
 * 7 Craftsmen
 > Beer-seller, Meat grower, Fur grower, Maid, Cobbler, Wine-seller
 * 2 Security
-> [Water Co](./Aquae-Ceres), Town
+> [Water Co](./Cerialia), Town
 * 3 Clergy
 > 1 Cult of Ceres, 2 Church of Terra
 * 119 Farmers
