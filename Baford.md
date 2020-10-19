@@ -18,5 +18,5 @@ Labor Pool:
 * 3 Clergy
 > 1 Cult of Ceres, 2 Church of Terra
 * 119 Farmers
-* 30 Water Miners
+* 30 Water Co Workers
 
