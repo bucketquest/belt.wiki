@@ -1,5 +1,5 @@
 Act 0
-1. Introduce [hopter](?) and the [baford]() job.
+1. Introduce [hopter](./Hopter) and the [baford]() job.
 
 2. Establish [docking](), and [shelter]() for Baford.
 
