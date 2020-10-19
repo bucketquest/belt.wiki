@@ -1,0 +1,23 @@
+1. Introduce [hopter](?) and the [baford]() job.
+
+2. Establish [docking](), and [shelter]() for Baford.
+
+***
+
+Act 1
+1. Interviews / Investigations
+
+***
+
+Act 2
+1. Town hall [meeting]() at 7pm
+> * In attendance: [Arol](), [Fluiso](), [Kenny](), [Aner](), [Decaius](), [Jerry](), and 16 others
+> * Secruity: [Victa](), [Scinia]()
+> * Agenda items: ?
+
+2. Further interviews and investigation
+
+***
+
+Act 3
+3. Reveal by PC's cleverness or by an ambush
