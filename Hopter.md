@@ -1,0 +1,1 @@
+This is a standard but expensive transport vehicle for movement between settlements. It hops high off the ground several times to get where it's going. A mini fusion battery pumps hydraulics between jumps. 
