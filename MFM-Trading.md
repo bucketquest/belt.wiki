@@ -1,0 +1,1 @@
+Mass for mass trading is a radical left [CTO](./CTO) policy that was little top down support but many settlements opt in to it.
