@@ -1,5 +1,5 @@
 ### Physical Characteristics
-Location: Ceres (just below surface), Water co territory
+Location: Ceres (just below surface), [Water Co](./Cerialia) territory
 
 Size: 4 acres
 
@@ -16,7 +16,7 @@ Labor Pool:
 * 7 Craftsmen
 > Beer-seller, Meat grower, Fur grower, Maid, Cobbler, Wine-seller
 * 2 Security
-> [Water Co](./Cerialia), Town
+> Water Co paid, Town paid
 * 3 Clergy
 > 1 Cult of Ceres, 2 Church of Terra
 * 119 Farmers
