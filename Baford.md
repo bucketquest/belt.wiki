@@ -3,6 +3,8 @@ Location: Ceres (just below surface), [Water Co](./Cerialia) territory
 
 Size: 4 acres
 
+Can be accessed through [void tunnels](./Void-Tunnels) or via a Water Co [dock](.Baford-Dock). 
+
 ![Baford](https://i.postimg.cc/xCJ0qx2N/baford.jpg)
 
 ### Demographics
