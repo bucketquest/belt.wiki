@@ -1,1 +1,1 @@
-Owned by the [Cerilla](sd)
+Owned by the [Cerialia](./Cerialia)
