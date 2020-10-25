@@ -1,0 +1,1 @@
+Minor planet in the asteroid belt.
