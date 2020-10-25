@@ -1,0 +1,3 @@
+An opaque substances that allows physical objects to pass through with minimal mixing on the atmospheres on either side of it. Can be used in place of an air lock. Long term it does off gas to the less pressurized side so it's generally advisable to seal one side of it between usage.
+
+Fast moving objects can create a hole in the V gel that will reseal but only if atmosphere isn't rapidly flowing through it.
