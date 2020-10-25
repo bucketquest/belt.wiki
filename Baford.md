@@ -3,7 +3,7 @@ Location: Ceres (just below surface), [Water Co](./Cerialia) territory
 
 Size: 4 acres
 
-Can be accessed through [void tunnels](./Void-Tunnels) or via a Water Co [dock](./Baford-Dock). The primary export is plant matter grown in 
+Can be accessed through [void tunnels](./Void-Tunnels) or via a Water Co [dock](./Baford-Dock). The primary export is food stuffs grown in [plant tanks](./Plant-Tank).
 
 ![Baford](https://i.postimg.cc/xCJ0qx2N/baford.jpg)
 
