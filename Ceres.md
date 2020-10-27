@@ -1,1 +1,1 @@
-Minor planet in the asteroid belt.
+Minor planet in the asteroid belt. Roughly one million square miles. There are 21 million people living on Ceres most in small [settlements](./Settlements-on-Ceres). They have their own [calendar system](./Calendars). And their own set of languages, referred to as [Ceresian](./Ceresian-Language), that sound very different from settlement to settlement but are widely understood by anyone who knows a form of it.
