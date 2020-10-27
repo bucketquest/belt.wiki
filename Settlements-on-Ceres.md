@@ -9,6 +9,7 @@ There are roughly 100 notable settlements on Ceres
 6. Arira at 25,774
 7. Enuca at 14,889
 8. Aciga at 12,119
+
 and 80 Settlements averaging at 4261 (from 1078 to 7596)
 
 ### Other
